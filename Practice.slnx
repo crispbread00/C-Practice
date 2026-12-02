@@ -2,5 +2,6 @@
   <Project Path="CollectionsSmartStack/CollectionsSmartStack.csproj" Id="8cb99892-73c3-4132-ac6c-ab6d9ed2801d" />
   <Project Path="DataTypesTask01/DataTypesTask01.csproj" />
   <Project Path="DataTypesTask02/DataTypesTask02.csproj" Id="d43b1090-8fbc-41fe-a779-767254ebd2f1" />
+  <Project Path="DelegatesOrderProcessing/DelegatesOrderProcessing.csproj" Id="52d81d9a-bd79-4474-8a1f-35d5cbdc622a" />
   <Project Path="OopProducts/OopProducts.csproj" Id="6a84b088-90b5-4c27-b78a-cc658b3849d8" />
 </Solution>
