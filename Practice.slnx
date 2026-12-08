@@ -2,6 +2,7 @@
   <Project Path="BookingSystem.Tests/BookingSystem.Tests.csproj" Id="66cf5a4c-0f9b-4301-acc8-0484a8c1d979" />
   <Project Path="BookingSystem/BookingSystem.csproj" Id="9411e258-7fb3-4083-ab6f-03ea24bfeb06" />
   <Project Path="CollectionsSmartStack/CollectionsSmartStack.csproj" Id="8cb99892-73c3-4132-ac6c-ab6d9ed2801d" />
+  <Project Path="DatabaseCrudUtility/DatabaseCrudUtility.csproj" Id="b6d03bda-a1ff-48a0-ba9a-0156f0fd76d5" />
   <Project Path="DataTypesTask01/DataTypesTask01.csproj" />
   <Project Path="DataTypesTask02/DataTypesTask02.csproj" Id="d43b1090-8fbc-41fe-a779-767254ebd2f1" />
   <Project Path="DelegatesOrderProcessing/DelegatesOrderProcessing.csproj" Id="52d81d9a-bd79-4474-8a1f-35d5cbdc622a" />
