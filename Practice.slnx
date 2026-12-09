@@ -8,4 +8,5 @@
   <Project Path="DelegatesOrderProcessing/DelegatesOrderProcessing.csproj" Id="52d81d9a-bd79-4474-8a1f-35d5cbdc622a" />
   <Project Path="LinqStoreAnalytics/LinqStoreAnalytics.csproj" Id="314d8ec3-5443-4603-b68c-b76e4f02be1d" />
   <Project Path="OopProducts/OopProducts.csproj" Id="6a84b088-90b5-4c27-b78a-cc658b3849d8" />
+  <Project Path="WebApiTrainingTracker/WebApiTrainingTracker.csproj" Id="9d985192-61b2-4c9e-bc3c-893a5bab7778" />
 </Solution>
